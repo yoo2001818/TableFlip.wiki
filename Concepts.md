@@ -2,13 +2,15 @@
 Basically **TableFlip** is an ECS framework.
 This means that a single entity can have many roles - for example, a player can be a deck at the same time.
 
-# Card
+# Components
+
+## Card
 Represents single card in the game.
 
 - type
 - direction
 
-# Deck
+## Deck
 An array of cards.
 Players should be able to load their own deck to the game.
 
@@ -21,22 +23,25 @@ Players should be able to load their own deck to the game.
 - get()
 - set()
 
-# Tile
+## Tile
 Represents a single tile.
 
 - children
 
-# TileGraph
+## TileGraph
 A linked graph of tiles. Used to make dice-game etc.
 
-# TileMap
+## TileMap
 A typical 2D tile map. Used to make chess-game etc.
 
-# HexTileMap
+## HexTileMap
 A hexagonal 2D tile map.
 
-# Pawn
+## Pawn
 Represents a 'pawn', that can be placed on a tile.
 
-# Dice
+## Dice
 Represents a single dice.
+
+## Player
+Represents a player.
