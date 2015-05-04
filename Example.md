@@ -30,3 +30,22 @@ Each player pawn has two attributes:
 ### Dice
 
 ### Player
+
+### Game rule
+When a turn starts, Player rolls a dice and see its number.
+Pawn goes forward for that amount, and follows 'snake' or 'ladder' if exists.
+If the pawn reaches the end, that player wins.
+
+This should be done asynchronously, so we should use list of actions etc.
+
+1. Frontend suggests the player to roll the dice.
+2. The player clicks 'Roll the dice' button.
+3. Frontend creates 'RollDiceAction' and sends it to the backend.
+4. Backend processes the action.
+5. Backend sends the result of action to the frontend.
+6. Frontend displays the result of rolling dice.
+7. 'MovePawnService' runs after the action.
+8. Backend moves the pawn.
+9. Backend sends the result of moving the pawn to the frontend.
+10. Frontend displays the result of moving the pawn.
+11. The turn ends.
