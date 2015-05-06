@@ -6,6 +6,7 @@ This means that a single entity can have many roles - for example, a player can 
 
 ## Card
 Represents single card in the game.
+Normally it shouldn't be used directly by Entity, It's helper class for Deck.
 
 - type
 - direction
